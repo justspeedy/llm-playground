@@ -1,0 +1,90 @@
+{
+  "app": {
+    "title": "Wie LLMs funktionieren",
+    "subtitle": "Ein visueller Spielplatz für Tokens, Wortwahrscheinlichkeiten, Sampling und Attention.",
+    "languageToggle": "English",
+    "languageName": "Deutsch",
+    "languageToggleAria": "Sprache auf Englisch umschalten",
+    "footerNote": "Läuft vollständig im Browser. Keine API-Schlüssel, kein Server, keine Kosten."
+  },
+  "nav": {
+    "tokenizer": "Tokenizer",
+    "nextToken": "Nächstes Token",
+    "sampling": "Temperatur & Top-P",
+    "attention": "Attention",
+    "moduleNavAria": "Module des Spielplatzes"
+  },
+  "tokenizer": {
+    "title": "Tokenizer",
+    "description": "Sieh, wie ein Sprachmodell Text in Tokens zerlegt, bevor es etwas vorhersagt.",
+    "inputLabel": "Text zum Tokenisieren",
+    "inputPlaceholder": "Schreibe einen Satz, zum Beispiel: The cat sat on the mat.",
+    "tokenCountLabel": "Tokens",
+    "charCountLabel": "Zeichen",
+    "vocabHint": "Bekannte Stücke nutzen das eingebaute Vokabular. Unbekannte Wörter fallen auf kleinere Teilwort-Stücke zurück.",
+    "emptyState": "Gib Text ein, um Tokens, IDs und Farben zu sehen.",
+    "tokenIdLabel": "Token-ID",
+    "clearButton": "Leeren",
+    "exampleButton": "Beispiel ausprobieren"
+  },
+  "nextToken": {
+    "title": "Wahrscheinlichkeiten für das nächste Token",
+    "description": "Wähle einen Startprompt, gehe dann Wort für Wort weiter und beobachte, wie sich die Kandidatenwahrscheinlichkeiten aktualisieren.",
+    "promptLabel": "Startprompt",
+    "contextLabel": "Aktueller Text",
+    "candidatesLabel": "Mögliche nächste Wörter",
+    "probabilityLabel": "Wahrscheinlichkeit",
+    "logitLabel": "Logit",
+    "stepButton": "Schritt",
+    "sampleButton": "Stichprobe",
+    "resetButton": "Zurücksetzen",
+    "chosenLabel": "Gewähltes Token",
+    "emptyCandidates": "Für diesen Pfad gibt es keine weiteren Spielzeug-Fortsetzungen.",
+    "includedLabel": "Von Top-P behalten",
+    "excludedLabel": "Herausgefiltert"
+  },
+  "sampling": {
+    "title": "Temperatur und Top-P",
+    "description": "Die Temperatur formt die Wahrscheinlichkeitskurve. Top-P behält nur den wahrscheinlichsten Kern der Tokens.",
+    "temperatureLabel": "Temperatur",
+    "temperatureHelp": "Niedrige Werte machen das Modell gieriger. Höhere Werte flachen die Verteilung ab und erhöhen die Vielfalt.",
+    "temperatureLow": "Gierig",
+    "temperatureHigh": "Zufällig",
+    "topPLabel": "Top-P",
+    "topPHelp": "Top-P behält die kleinste Token-Menge, deren Wahrscheinlichkeiten diese Schwelle erreichen.",
+    "topPLow": "Eng",
+    "topPHigh": "Volle Liste",
+    "greedyHint": "Bei nahezu null Temperatur wählt der Spielplatz immer das höchste Logit.",
+    "renormalizedLabel": "Renormalisierte Wahrscheinlichkeit"
+  },
+  "attention": {
+    "title": "Attention-Hervorhebung",
+    "description": "Klicke ein Token an, um zu sehen, auf welche früheren Wörter es achtet. Pronomen zeigen oft auf das Nomen, das sie auflösen.",
+    "sentenceLabel": "Beispielsatz",
+    "tokensLabel": "Tokens",
+    "weightsLabel": "Attention-Gewichte",
+    "selectedTokenLabel": "Ausgewähltes Token",
+    "weightHint": "Jede Zeile der Attention-Karte summiert sich zu 1.",
+    "pronounHint": "Vergleiche „it was too tired“ mit „it was too wide“, um Pronomenauflösung zu sehen.",
+    "emptyState": "Wähle ein Token, um seine Attention-Gewichte hervorzuheben."
+  },
+  "shortcuts": {
+    "title": "Tastaturkürzel",
+    "step": "Zum nächsten Token gehen",
+    "sample": "Ein nächstes Token ziehen",
+    "reset": "Aktuellen Prompt zurücksetzen",
+    "clearTokenizer": "Tokenizer-Eingabe leeren",
+    "nextModule": "Zum nächsten Modul wechseln",
+    "previousModule": "Zum vorherigen Modul wechseln",
+    "toggleLanguage": "Zwischen Englisch und Deutsch wechseln",
+    "showHelp": "Diese Kürzelliste ein- oder ausblenden",
+    "stepKeys": "Leertaste oder Eingabe",
+    "sampleKeys": "S",
+    "resetKeys": "R",
+    "clearTokenizerKeys": "C",
+    "nextModuleKeys": "Pfeil rechts",
+    "previousModuleKeys": "Pfeil links",
+    "toggleLanguageKeys": "L",
+    "showHelpKeys": "?"
+  }
+}

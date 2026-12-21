@@ -1,0 +1,14 @@
+{
+  "name": "llm-playground",
+  "version": "0.1.0",
+  "description": "Visual How LLMs Work playground — pure JavaScript engine for a $0 static browser app.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
