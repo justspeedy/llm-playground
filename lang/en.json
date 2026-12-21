@@ -1,0 +1,90 @@
+{
+  "app": {
+    "title": "How LLMs Work",
+    "subtitle": "A visual playground for tokens, next-word probabilities, sampling, and attention.",
+    "languageToggle": "Deutsch",
+    "languageName": "English",
+    "languageToggleAria": "Switch language to German",
+    "footerNote": "Runs entirely in your browser. No API keys, no server, no cost."
+  },
+  "nav": {
+    "tokenizer": "Tokenizer",
+    "nextToken": "Next token",
+    "sampling": "Temperature & Top-P",
+    "attention": "Attention",
+    "moduleNavAria": "Playground modules"
+  },
+  "tokenizer": {
+    "title": "Tokenizer",
+    "description": "See how a language model splits text into tokens before it predicts anything.",
+    "inputLabel": "Text to tokenize",
+    "inputPlaceholder": "Type a sentence, for example: The cat sat on the mat.",
+    "tokenCountLabel": "Tokens",
+    "charCountLabel": "Characters",
+    "vocabHint": "Known pieces use the built-in vocabulary. Unknown words fall back to smaller subword pieces.",
+    "emptyState": "Enter some text to see tokens, ids, and colors.",
+    "tokenIdLabel": "Token id",
+    "clearButton": "Clear",
+    "exampleButton": "Try an example"
+  },
+  "nextToken": {
+    "title": "Next-token probabilities",
+    "description": "Pick a starter prompt, then step forward one word at a time and watch the candidate probabilities update.",
+    "promptLabel": "Starter prompt",
+    "contextLabel": "Current text",
+    "candidatesLabel": "Candidate next words",
+    "probabilityLabel": "Probability",
+    "logitLabel": "Logit",
+    "stepButton": "Step",
+    "sampleButton": "Sample",
+    "resetButton": "Reset",
+    "chosenLabel": "Chosen token",
+    "emptyCandidates": "No further toy continuations are available for this path.",
+    "includedLabel": "Kept by Top-P",
+    "excludedLabel": "Filtered out"
+  },
+  "sampling": {
+    "title": "Temperature and Top-P",
+    "description": "Temperature reshapes the probability curve. Top-P keeps only the most likely nucleus of tokens.",
+    "temperatureLabel": "Temperature",
+    "temperatureHelp": "Lower values make the model greedier. Higher values flatten the distribution and add variety.",
+    "temperatureLow": "Greedy",
+    "temperatureHigh": "Random",
+    "topPLabel": "Top-P",
+    "topPHelp": "Top-P keeps the smallest set of tokens whose probabilities add up to this threshold.",
+    "topPLow": "Narrow",
+    "topPHigh": "Full list",
+    "greedyHint": "At near-zero temperature the playground always picks the top logit.",
+    "renormalizedLabel": "Renormalized probability"
+  },
+  "attention": {
+    "title": "Attention highlighter",
+    "description": "Click a token to see which earlier words it attends to. Pronouns often point back to the noun they resolve.",
+    "sentenceLabel": "Example sentence",
+    "tokensLabel": "Tokens",
+    "weightsLabel": "Attention weights",
+    "selectedTokenLabel": "Selected token",
+    "weightHint": "Each row of the attention map sums to 1.",
+    "pronounHint": "Compare “it was too tired” with “it was too wide” to see pronoun resolution.",
+    "emptyState": "Select a token to highlight its attention weights."
+  },
+  "shortcuts": {
+    "title": "Keyboard shortcuts",
+    "step": "Step to the next token",
+    "sample": "Sample a next token",
+    "reset": "Reset the current prompt",
+    "clearTokenizer": "Clear the tokenizer input",
+    "nextModule": "Go to the next module",
+    "previousModule": "Go to the previous module",
+    "toggleLanguage": "Toggle English and German",
+    "showHelp": "Show or hide this shortcut list",
+    "stepKeys": "Space or Enter",
+    "sampleKeys": "S",
+    "resetKeys": "R",
+    "clearTokenizerKeys": "C",
+    "nextModuleKeys": "Arrow Right",
+    "previousModuleKeys": "Arrow Left",
+    "toggleLanguageKeys": "L",
+    "showHelpKeys": "?"
+  }
+}
